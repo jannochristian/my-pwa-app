@@ -6,16 +6,15 @@ export default function NavigationBar() {
   const location = useLocation();
 
   return (
-    <nav className="fixed bottom-0 left-0 w-full bg-transparent text-white border-t border-transparent z-50 flex flex-col items-center">
-      {/* Navigation Buttons */}
-      <div className="flex justify-around w-full py-3">
+    <nav className="fixed bottom-4 left-0 w-full bg-transparent text-white z-50 flex flex-col items-center">
+      <div className="flex justify-around w-full py-2">
         <Link
           to="/"
           className={`flex flex-col items-center text-sm ${
             location.pathname === "/" ? "text-red-600" : "text-white"
           }`}
         >
-          <Home size={22} />
+          <Home size={22} className="mb-1" />
           <span>Home</span>
         </Link>
 
@@ -25,7 +24,7 @@ export default function NavigationBar() {
             location.pathname === "/favorites" ? "text-red-600" : "text-white"
           }`}
         >
-          <Heart size={22} />
+          <Heart size={22} className="mb-1" />
           <span>Favorites</span>
         </Link>
       </div>
